@@ -1,0 +1,813 @@
+<!doctype html>
+<html id="top" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Testing 120 intake scenarios in under four minutes · Ace Canacan</title>
+  <meta name="description" content="A small prompt edit can quietly change which inquiries reach a person. I built a test suite that shows the reviewer exactly which scenario broke.">
+  <meta property="og:title" content="Testing 120 intake scenarios in under four minutes · Ace Canacan">
+  <meta property="og:description" content="A small prompt edit can quietly change which inquiries reach a person. I built a test suite that shows the reviewer exactly which scenario broke.">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/mark.svg">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script defer src="../../../assets/site.js"></script>
+  <script defer src="../../../assets/demo.js"></script>
+</head>
+<body class="page-case">
+  <a href="#main" class="skip">Skip to content</a>
+    <header class="topbar"><div class="frame header-row">
+      <a class="brand" href="../../../index.html" aria-label="Ace Canacan, home"><img src="../../../assets/mark.svg" width="34" height="34" alt=""><span>Ace<br>Canacan</span></a>
+      <button hidden type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Open navigation"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      <nav id="nav" aria-label="Main"><a href="../../../index.html">Home</a><a href="../../../work/case-studies/index.html" aria-current="location">Work</a><a href="../../../about/index.html">About</a><a href="../../../resume/index.html">Résumé</a></nav>
+      <a class="btn primary" href="../../../hire/index.html">Hire me <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div></header>
+  <main id="main" tabindex="-1"><article class="frame detail">
+    <header class="case-top">
+      <a class="return" href="../../../work/case-studies/index.html"><span class="badge"><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></span>Case studies</span></a>
+      <h1>Testing 120 intake scenarios in under four minutes</h1>
+      <div class="byline"><span class="sector">Developer tools</span>
+        <span>Intake Reply Eval Kit</span>
+        <div class="jumps"><a href="#workflow" class="jump">Explore workflow <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><a href="#demo" class="jump">Try demo <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l13-8Z"/></svg></a></div>
+      </div>
+    </header>
+    <figure class="case-figure" role="img" aria-label="A matrix of 120 scenario tiles with a single test enlarged for close inspection."><svg class="art art-evals" viewBox="0 0 1060 642" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" fill="none"><defs>
+    <linearGradient id="evals-ground" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#20212b"/><stop offset="0.500" stop-color="#16151f"/><stop offset="1.000" stop-color="#09090e"/></linearGradient>
+    <linearGradient id="evals-tile" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#444250"/><stop offset="1.000" stop-color="#252535"/></linearGradient>
+    <linearGradient id="evals-top" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#e3d8fc"/><stop offset="0.500" stop-color="#c1a9ff"/><stop offset="1.000" stop-color="#9175f5"/></linearGradient>
+    <radialGradient id="evals-rad" cx=".56" cy=".51" r=".5"><stop offset="0.000" stop-color="#7758e6"/><stop offset="0.500" stop-color="#3b2d72"/><stop offset="1.000" stop-color="#32234500"/></radialGradient>
+    <filter id="evals-float" x="-60%" y="-60%" width="220%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="33" stdDeviation="26" flood-color="#0c061e" flood-opacity="0.7"/></filter>
+    <filter id="evals-halo" x="-60%" y="-150%" width="220%" height="400%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#evals-ground)" opacity="1"/><rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#evals-rad)" opacity="0.8"/>
+  <g transform="matrix(1.05 -.19 .42 .84 50 140)">
+    <g transform="translate(0 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 0)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 57)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 114)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 171)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-top)" stroke="#f6f2ff" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#5d36d6"/>
+      </g><g transform="translate(342 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 228)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 285)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 342)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 399)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 456)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(0 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(57 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(114 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(171 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(228 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(285 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(342 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(399 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(456 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(513 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(570 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g><g transform="translate(627 513)">
+        <rect x="0" y="6" width="48" height="48" rx="9" fill="#12111b" />
+        <rect x="0" y="0" width="48" height="48" rx="9" fill="url(#evals-tile)" stroke="#ffffff21" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="5" fill="#9a94ae"/>
+      </g>
+    <rect x="280" y="223" width="58" height="58" rx="11" fill="none" stroke="#e0d9ff" stroke-width="3"/>
+  </g>
+  <path d="M512 290h50l45-50h50" fill="none" stroke="#d0c2ff" stroke-width="3" />
+  <g transform="translate(636 135) rotate(5 130 120)">
+    <rect x="-10" y="15" width="296" height="239" rx="42" fill="#986cff" opacity=".64" filter="url(#evals-halo)"/>
+    <g filter="url(#evals-float)">
+      <rect x="0" y="12" width="279" height="238" rx="35" fill="#674cbe" />
+      <rect x="0" y="0" width="279" height="238" rx="35" fill="url(#evals-top)" stroke="#efe8ff" stroke-width="2"/>
+      <text x="30" y="52" font-size="18" fill="#38285e" font-weight="600" letter-spacing="-.025em" font-family="ui-monospace, Consolas, monospace">SCENARIO</text>
+      <text x="28" y="146" font-size="86" fill="#2a1951" font-weight="560" letter-spacing="-.025em" >054</text>
+      <path d="M32 164H245" fill="none" stroke="#453078" stroke-width="1" />
+      <text x="30" y="207" font-size="25" fill="#2f1d5a" font-weight="620" letter-spacing="-.025em" >Staff handoff</text>
+    </g>
+  </g></svg></figure>
+    <section class="metrics" aria-label="Project results">
+      <div><strong>120 scenarios</strong><span>Synthetic intake conversations</span></div><div><strong>Under 4 min</strong><span>Per pull request</span></div>
+    </section>
+    <div class="story">
+      <div class="read"><p class="standfirst">A small prompt edit can quietly change which inquiries reach a person. I built a test suite that shows the reviewer exactly which scenario broke.</p></div>
+      <dl class="facts"><div><dt>Built by</dt><dd>Ace Canacan</dd></div><div><dt>Role</dt><dd>Creator</dd></div><div><dt>Project</dt><dd>Intake Reply Eval Kit</dd></div><div><dt>Focus</dt><dd>Prompt evaluation</dd></div><div><dt>Tools</dt><dd>Python, pytest, Claude API, automated release checks</dd></div></dl>
+      <section class="read"><h2>How I tested a change to a reply</h2><p>If someone asks to speak with a person, the reply should offer a handoff. I turned expectations like this into scenarios that a reviewer can repeat after each change.</p><p>I wrote a pytest suite that replays 120 synthetic intake scenarios against Claude prompts. Structured outputs record how each reply performed. Each proposed change runs through the suite before review.</p></section>
+      <section class="architecture" id="workflow" aria-labelledby="workflow-heading">
+    <div class="print-id"><span>Ace Canacan · Prompt evaluation</span><span>acecanacanjr@gmail.com</span></div>
+    <div class="read"><span class="eyeline">Workflow architecture</span>
+      <h2 id="workflow-heading">What makes a prompt change safe to review?</h2>
+      <p>Step through a test run and follow the result back to the author. This simplified example uses synthetic data.</p>
+    </div>
+    <div class="machine">
+      <div class="runbar" hidden>
+        <div class="traces">
+          <strong>Run an example</strong>
+          <a href="#adapt" class="jump">Adapt &amp; copy <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <div class="trace-buttons" role="group" aria-label="Run a synthetic example">
+            <button type="button" data-run="0" aria-pressed="false" data-trace="A sample inquiry asks to speak with a person.|The revised reply offers a staff handoff.|The reply meets the escalation rule in this example.|The reviewer can inspect the result before accepting the change."><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l13-8Z"/></svg><span>Checks pass</span></button><button type="button" data-run="1" aria-pressed="false" data-trace="A sample inquiry asks to speak with a person.|The new reply offers only a help article.|The reply fails the expected handoff rule.|The reviewer can see which scenario failed and rerun it after a revision."><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l13-8Z"/></svg><span>Regression found</span></button>
+          </div>
+        </div>
+        <p class="trace-output" role="status"></p>
+      </div>
+      <div class="map" role="group" aria-label="Workflow steps" hidden><svg class="wires horizontal" aria-hidden="true" viewBox="0 0 1000 260" preserveAspectRatio="none">
+    <path data-link="1" d="M110 130H350"/>
+    <path data-link="2" d="M350 130H590"/>
+    <path data-link="3" d="M590 130H718C770 130 723 60 780 60H894"/>
+    <path data-link="4" d="M590 130H718C770 130 723 200 780 200H894"/>
+  </svg>
+  <svg class="wires vertical" aria-hidden="true" viewBox="0 0 400 400" preserveAspectRatio="none">
+    <path data-link="1" d="M200 40V136"/>
+    <path data-link="2" d="M200 136V232"/>
+    <path data-link="3" d="M200 232V278Q200 300 180 300H116Q96 300 96 320V360"/>
+    <path data-link="4" d="M200 232V278Q200 300 220 300H284Q304 300 304 320V360"/>
+  </svg><button type="button" class="station" data-step="0" aria-pressed="true" aria-controls="stage-0">
+    <span class="station-icon"><svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 7 12 2l10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg></span>
+    <span><span class="node-num">01</span>Select scenarios</span>
+  </button><button type="button" class="station" data-step="1" aria-pressed="false" aria-controls="stage-1">
+    <span class="station-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l13-8Z"/></svg></span>
+    <span><span class="node-num">02</span>Replay replies</span>
+  </button><button type="button" class="station" data-step="2" aria-pressed="false" aria-controls="stage-2">
+    <span class="station-icon"><svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 12h5c6 0 3-7 9-7h4m-3-3 3 3-3 3M8 12c6 0 3 7 9 7h4m-3-3 3 3-3 3"/></svg></span>
+    <span><span class="node-num">03</span>Grade replies</span>
+  </button><button type="button" class="station" data-step="3" aria-pressed="false" aria-controls="stage-3">
+    <span class="station-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></span>
+    <span><span class="node-num">04A</span>Send to review</span>
+  </button><button type="button" class="station" data-step="4" aria-pressed="false" aria-controls="stage-4">
+    <span class="station-icon"><svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M14 3a6 6 0 0 0-7 8l-5 6 4 4 6-6a6 6 0 0 0 8-7l-4 4-5-5Z"/></svg></span>
+    <span><span class="node-num">04B</span>Revise and rerun</span>
+  </button></div>
+      <p class="print-choice">Does the change pass? Choose 04A for “Checks pass” or 04B for “Regression found”.</p>
+      <div class="sheets" aria-live="polite" aria-atomic="true"><section class="sheet" id="stage-0">
+    <div class="sheet-title"><h3>01 · Select scenarios</h3><span>Test owner</span></div>
+    <p>Choose repeatable synthetic inquiries and define the expected behavior for each. Give every example a stable name so a failure is easy to find.</p>
+    <dl><div><dt>Input</dt><dd>Proposed prompt revision</dd></div><div><dt>Output</dt><dd>Named scenarios and rules</dd></div></dl>
+  </section><section class="sheet" id="stage-1">
+    <div class="sheet-title"><h3>02 · Replay replies</h3><span>Test runner</span></div>
+    <p>Run the same inputs against the candidate. Keep each reply paired with its scenario, expected behavior and version.</p>
+    <dl><div><dt>Input</dt><dd>Candidate revision and scenarios</dd></div><div><dt>Output</dt><dd>One reply per scenario</dd></div></dl>
+  </section><section class="sheet" id="stage-2">
+    <div class="sheet-title"><h3>03 · Grade replies</h3><span>Evaluation step</span></div>
+    <p>Check each response against its rule. Compare results with the accepted version. Flag missing checks and behavior that regressed.</p>
+    <dl><div><dt>Input</dt><dd>Replies and expectations</dd></div><div><dt>Output</dt><dd>Results by scenario</dd></div></dl>
+  </section><section class="sheet" id="stage-3">
+    <div class="sheet-title"><h3>04A · Send to review</h3><span>Reviewer</span></div>
+    <p>Attach a summary to the change. The reviewer can inspect examples and decide whether to accept the revision.</p>
+    <dl><div><dt>Input</dt><dd>Complete run without regressions</dd></div><div><dt>Output</dt><dd>Ready for a person to review</dd></div></dl>
+  </section><section class="sheet" id="stage-4">
+    <div class="sheet-title"><h3>04B · Revise and rerun</h3><span>Prompt author</span></div>
+    <p>Hold the change. Identify the failing scenario and rule, correct the revision and replay the complete set to catch effects elsewhere.</p>
+    <dl><div><dt>Input</dt><dd>A failed or missing check</dd></div><div><dt>Output</dt><dd>New candidate for testing</dd></div></dl>
+  </section></div>
+      <div class="flow-controls" hidden>
+        <button type="button" class="previous" aria-label="Previous step"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+        <span class="position"></span>
+        <button type="button" class="btn secondary next"><span>Next step</span> <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <div class="branch" hidden><p>Does the change pass?</p>
+         <button type="button" class="btn secondary" data-route="3">Checks pass <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><button type="button" class="btn secondary" data-route="4">Regression found <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <section class="adapt" id="adapt" aria-labelledby="adapt-heading">
+    <div class="setup">
+      <span class="eyeline">Adapt this workflow</span>
+      <h3 id="adapt-heading">When do you want to run the checks?</h3>
+      <div class="choices" role="group" aria-labelledby="adapt-heading" hidden>
+        <button type="button" data-choice="0" aria-pressed="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Every change</button><button type="button" data-choice="1" aria-pressed="false"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Before release</button>
+      </div>
+      <div class="alternatives" aria-live="polite" aria-atomic="true">
+        <div class="variant">
+          <strong>Every change</strong><p>Attach the test report to the proposed change. Include the scenario name, expected behavior and observed result so the author can reproduce a failure.</p>
+          <p class="verify"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg> <span>Change one reply to omit the handoff. Verify that the report identifies the right scenario.</span></p>
+        </div><div class="variant">
+          <strong>Before release</strong><p>Run the full scenario set against the exact version scheduled for release. Keep its report with that version. Rerun the checks after any edit.</p>
+          <p class="verify"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg> <span>Change the candidate after a passing run. The old report should no longer authorize release.</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="proving"><strong>Test with synthetic data</strong><p>Use a synthetic request for a human. Compare a reply that ignores the request with one that offers a handoff. Verify that the failed example is named and blocks a passing result.</p></div>
+    <div class="machine-header" hidden>
+      <span>Both paths and your setup are included.</span>
+      <div class="exports"><button hidden type="button" class="btn secondary" data-print><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h.1"/></svg> Print guide</button>
+        <button hidden type="button" class="btn primary" data-copy="blueprint"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2Zm5-4q0-1-2-1H5q-2 0-2 2v8q0 2 1 2"/></svg> Copy workflow</button></div>
+    </div>
+    <div id="copy-notice" class="copy-result" role="status" aria-live="polite"></div>
+    <textarea id="blueprint" rows="9" aria-label="Plain-language workflow" hidden readonly>Prompt evaluation · A workflow to adapt
+
+Step through a test run and follow the result back to the author.
+
+01 · Select scenarios — Test owner
+Input — Proposed prompt revision
+Choose repeatable synthetic inquiries and define the expected behavior for each. Give every example a stable name so a failure is easy to find.
+Result — Named scenarios and rules
+
+02 · Replay replies — Test runner
+Input — Candidate revision and scenarios
+Run the same inputs against the candidate. Keep each reply paired with its scenario, expected behavior and version.
+Result — One reply per scenario
+
+03 · Grade replies — Evaluation step
+Input — Replies and expectations
+Check each response against its rule. Compare results with the accepted version. Flag missing checks and behavior that regressed.
+Result — Results by scenario
+
+Does the change pass?
+04A · Checks pass
+04B · Regression found
+
+04A · Send to review — Reviewer
+Input — Complete run without regressions
+Attach a summary to the change. The reviewer can inspect examples and decide whether to accept the revision.
+Result — Ready for a person to review
+
+04B · Revise and rerun — Prompt author
+Input — A failed or missing check
+Hold the change. Identify the failing scenario and rule, correct the revision and replay the complete set to catch effects elsewhere.
+Result — New candidate for testing
+
+Test with synthetic data
+
+Use a synthetic request for a human. Compare a reply that ignores the request with one that offers a handoff. Verify that the failed example is named and blocks a passing result.</textarea>
+  </section>
+    </div>
+  </section>
+      <section id="demo" class="inspection" aria-labelledby="demo-title">
+    <div class="read">
+      <h2 id="demo-title">Spot the missing handoff</h2>
+      <p class="instructions" hidden>Compare two replies to the same sample request. This illustrates one rule from a review.</p>
+    </div>
+    <div class="lab" data-demo="evals">
+      <div class="lab-meta"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q12-3 22 12 12 27 2 12ZM15 12a3 3 0 1 0-6 0 3 3 0 0 0 6 0"/></svg> Illustrative demo <span>·</span> Synthetic data</div>
+      <div class="lab-live" hidden>
+        <div class="switcher" role="group" aria-label="Spot the missing handoff"><button type="button" data-state="0" aria-pressed="true">First draft</button><button type="button" data-state="1" aria-pressed="false">Revised draft</button></div>
+        <div class="stage" aria-live="polite" aria-atomic="true"></div>
+      </div>
+      <p class="demo-fallback">The first reply ignores a request for a person. The revised reply acknowledges the request and offers a handoff, satisfying the example rule.</p>
+    </div>
+  </section>
+      <section class="read"><h2>Name the broken scenario</h2><p>When a prompt regresses, the check fails and names the scenario. A developer can inspect the rule, compare the response against the expected behavior and rerun the suite after editing the prompt.</p></section>
+      <section class="read outcome"><h2>What changed</h2><p>A full run finished in under four minutes per pull request. A reviewer could examine the failing case while the change was still open.</p>
+        
+        <a class="contact-line" href="mailto:acecanacanjr@gmail.com?subject=Working%20together%20%C2%B7%20AI%20automation">Ask me about this project <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </section>
+    </div>
+    <div class="section-head"><h2>More work</h2><a class="btn secondary" href="../../../work/case-studies/index.html">All case studies <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="cards"><article class="project" data-sector="tools">
+    <a href="../../../work/case-studies/workflow-guard/index.html" aria-labelledby="title-workflow-guard" class="project-link">
+      <div class="card-top"><div><p>Independent project</p><h3 id="title-workflow-guard">Catching 37 risky workflow changes before deployment</h3></div>
+      <span class="card-arrow"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
+      <div class="cover" aria-hidden="true"><svg class="art art-guard" viewBox="0 0 1060 642" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" fill="none"><defs>
+    <linearGradient id="guard-bg" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#101d42"/><stop offset="0.500" stop-color="#070e24"/><stop offset="1.000" stop-color="#030614"/></linearGradient>
+    <radialGradient id="guard-pool" cx=".5" cy=".42" r=".56"><stop offset="0.000" stop-color="#324d9b"/><stop offset="0.500" stop-color="#141e47"/><stop offset="1.000" stop-color="#0c102600"/></radialGradient>
+    <linearGradient id="guard-tile" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#485d9c"/><stop offset="0.500" stop-color="#1e305e"/><stop offset="1.000" stop-color="#101b3a"/></linearGradient>
+    <linearGradient id="guard-interior" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#303f76"/><stop offset="0.500" stop-color="#142452"/><stop offset="1.000" stop-color="#16224a"/></linearGradient>
+    <linearGradient id="guard-spark" x2="0" y2="1"><stop offset="0.000" stop-color="#5d65ae00"/><stop offset="0.500" stop-color="#9aafff"/><stop offset="1.000" stop-color="#748ada00"/></linearGradient>
+    <filter id="guard-shine" x="-60%" y="-150%" width="220%" height="400%"><feGaussianBlur stdDeviation="10"/></filter>
+    <pattern id="guard-dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.7" fill="#aecbff"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#guard-bg)" opacity="1"/><rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#guard-pool)" opacity="0.84"/><rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#guard-dots)" opacity="0.24"/>
+  <g opacity=".22"><path d="M-10 281h140M925 281H1070" fill="none" stroke="#96a3ff" stroke-width="1" /><path d="M-10 301h140M925 301H1070" fill="none" stroke="#96a3ff" stroke-width="1" /><path d="M-10 321h140M925 321H1070" fill="none" stroke="#96a3ff" stroke-width="1" /><path d="M-10 341h140M925 341H1070" fill="none" stroke="#96a3ff" stroke-width="1" /></g>
+  <g filter="url(#guard-shine)"><path d="M226 316H295C378 316 314 163 407 163H478M594 163H667Q717 163 717 215V263Q717 316 768 316H821" fill="none" stroke="#82a1ff" stroke-width="10" /><path d="M295 316C378 316 314 464 407 464H461" fill="none" stroke="#f3923d" stroke-width="9" /></g>
+  <path d="M226 316H295C378 316 314 163 407 163H478M594 163H667Q717 163 717 215V263Q717 316 768 316H821" fill="none" stroke="#becfff" stroke-width="4" />
+  <path d="M295 316C378 316 314 464 407 464H461" fill="none" stroke="#ffbb62" stroke-width="4" />
+  <circle cx="296" cy="316" r="12" fill="#506ac1"/><circle cx="296" cy="316" r="6" fill="#e8f2ff"/>
+  <circle cx="388" cy="166" r="5" fill="#e3edff"/><circle cx="717" cy="241" r="5" fill="#e3edff"/>
+  <g transform="translate(163 316)">
+      <rect x="-62" y="-62" width="124" height="124" rx="33" fill="#738dfa22" stroke="#98abff32" stroke-width="2"/>
+      <rect x="-53" y="-53" width="106" height="106" rx="26" fill="url(#guard-tile)" stroke="#91aaff66" stroke-width="2"/>
+      <rect x="-47" y="-47" width="94" height="94" rx="21" fill="url(#guard-interior)" stroke="#9ab9fb1c" stroke-width="2"/>
+      <path d="M-23 1h44M7-13 21 1 7 15M-12-18v-5h-16v48h16v-5" fill="none" stroke="#e3edff" stroke-width="4" />
+      <text x="0" y="103" font-size="25" fill="#d2dbf9" font-weight="520" letter-spacing="-.025em" text-anchor="middle">Import</text>
+    </g>
+  <g transform="translate(533 163)">
+      <rect x="-62" y="-62" width="124" height="124" rx="33" fill="#738dfa22" stroke="#98abff32" stroke-width="2"/>
+      <rect x="-53" y="-53" width="106" height="106" rx="26" fill="url(#guard-tile)" stroke="#91aaff66" stroke-width="2"/>
+      <rect x="-47" y="-47" width="94" height="94" rx="21" fill="url(#guard-interior)" stroke="#9ab9fb1c" stroke-width="2"/>
+      <path d="M-17 2l12 12 23-28M0-29l25 9v16q0 22-25 34-25-12-25-34v-16Z" fill="none" stroke="#e3edff" stroke-width="4" />
+      <text x="0" y="103" font-size="25" fill="#d2dbf9" font-weight="520" letter-spacing="-.025em" text-anchor="middle">Validate</text>
+    </g>
+  <g transform="translate(884 316)">
+      <rect x="-62" y="-62" width="124" height="124" rx="33" fill="#738dfa22" stroke="#98abff32" stroke-width="2"/>
+      <rect x="-53" y="-53" width="106" height="106" rx="26" fill="url(#guard-tile)" stroke="#91aaff66" stroke-width="2"/>
+      <rect x="-47" y="-47" width="94" height="94" rx="21" fill="url(#guard-interior)" stroke="#9ab9fb1c" stroke-width="2"/>
+      <path d="M0 9v-33m-15 15 15-15L15-9M-24 9v15h48V9" fill="none" stroke="#e3edff" stroke-width="4" />
+      <text x="0" y="103" font-size="25" fill="#d2dbf9" font-weight="520" letter-spacing="-.025em" text-anchor="middle">Deploy</text>
+    </g>
+  <path d="M769 76V561" fill="none" stroke="url(#guard-spark)" stroke-width="3" />
+  <path d="M602 464H676Q717 464 717 423V380Q717 316 769 316" fill="none" stroke="#7685b7" stroke-width="3" stroke-dasharray="8 12"/>
+  <circle cx="460" cy="464" r="7" fill="#ffbb62"/><circle cx="602" cy="464" r="7" fill="#9da9d0"/>
+  <rect x="482" y="413" width="102" height="102" rx="26" fill="#ffbb6218" stroke="#ffb261" stroke-width="2"/>
+  <path d="M533 438l25 46h-50ZM533 454v11m0 9v.5" fill="none" stroke="#ffbb62" stroke-width="4" />
+  <text x="533" y="566" font-size="25" fill="#ffbb62" font-weight="530" letter-spacing="-.025em" text-anchor="middle">Missing error path</text></svg></div>
+    </a></article><article class="project" data-sector="legal">
+    <a href="../../../work/case-studies/legal-intake/index.html" aria-labelledby="title-legal-intake" class="project-link">
+      <div class="card-top"><div><p>US legal marketing agency</p><h3 id="title-legal-intake">Screening leads in 8 minutes instead of 25</h3></div>
+      <span class="card-arrow"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
+      <div class="cover" aria-hidden="true"><svg class="art art-legal" viewBox="0 0 1060 642" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" fill="none"><defs>
+    <linearGradient id="legal-desk" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#e8dccb"/><stop offset="0.500" stop-color="#cdbda9"/><stop offset="1.000" stop-color="#ab9a86"/></linearGradient>
+    <linearGradient id="legal-paper" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#fffcf4"/><stop offset="0.500" stop-color="#f9f5ec"/><stop offset="1.000" stop-color="#e6e0d6"/></linearGradient>
+    <linearGradient id="legal-tab" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#bba083"/><stop offset="0.500" stop-color="#debf97"/><stop offset="1.000" stop-color="#f4d5a5"/></linearGradient>
+    <filter id="legal-sheet" x="-60%" y="-60%" width="220%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="13" stdDeviation="15" flood-color="#482f18" flood-opacity="0.25"/></filter>
+    <filter id="legal-slip" x="-60%" y="-60%" width="220%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="19" stdDeviation="13" flood-color="#452e1e" flood-opacity="0.32"/></filter>
+    <pattern id="legal-rule" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 0H18" stroke="#5a4029" stroke-opacity=".1" stroke-width="1.5"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#legal-desk)" opacity="1"/><rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#legal-rule)" opacity="1"/>
+  <g transform="rotate(-13 515 300)" filter="url(#legal-sheet)">
+    <path fill="url(#legal-tab)" d="M148 115Q148 99 164 99H348L391 56H712Q731 56 731 72V863H148Z"/>
+    <rect x="161" y="114" width="554" height="805" rx="6" fill="#fff9e9" />
+    <text x="421" y="88" font-size="18" fill="#765e46" font-weight="550" letter-spacing="-.025em" font-family="ui-monospace, Consolas, monospace">02   /   INTAKE</text>
+  </g>
+  <g transform="rotate(6 466 340)" filter="url(#legal-sheet)">
+    <rect x="243" y="74" width="516" height="774" rx="5" fill="#eae3d3" />
+    <rect x="237" y="69" width="516" height="774" rx="5" fill="#fcf7ea" />
+  </g>
+  <g transform="rotate(-4 464 346)" filter="url(#legal-sheet)">
+    <rect x="202" y="63" width="530" height="787" rx="5" fill="url(#legal-paper)" />
+    <text x="248" y="130" font-size="17" fill="#726b60" font-weight="480" letter-spacing="-.025em" font-family="ui-monospace, Consolas, monospace">CASE FILE    /    042</text>
+    <path d="M247 154H684" fill="none" stroke="#282726" stroke-width="2" />
+    <text x="245" y="222" font-size="48" fill="#282726" font-weight="500" letter-spacing="-.025em" font-family="Georgia,serif">Case intake</text>
+    <rect x="247" y="258" width="397" height="6" rx="3" fill="#ccc6ba" /><rect x="247" y="276" width="381.12" height="6" rx="3" fill="#ccc6ba" /><rect x="247" y="294" width="309.66" height="6" rx="3" fill="#ccc6ba" />
+    <path d="M247 347H675M247 427H675M247 507H675" fill="none" stroke="#b9b1a2" stroke-width="2" />
+    <text x="248" y="398" font-size="27" fill="#282726" font-weight="500" letter-spacing="-.025em" >Incident date</text>
+    <text x="248" y="476" font-size="27" fill="#282726" font-weight="500" letter-spacing="-.025em" >Other party</text>
+    <path d="M234 408Q293 400 412 409M239 487q84-9 162-4" fill="none" stroke="#b54330" stroke-width="3" />
+    <rect x="247" y="552" width="397" height="6" rx="3" fill="#ccc6ba" /><rect x="247" y="570" width="381.12" height="6" rx="3" fill="#ccc6ba" /><rect x="247" y="588" width="309.66" height="6" rx="3" fill="#ccc6ba" /><rect x="247" y="606" width="361.27000000000004" height="6" rx="3" fill="#ccc6ba" /><rect x="247" y="624" width="246.14" height="6" rx="3" fill="#ccc6ba" />
+  </g>
+  <g transform="rotate(7 760 380)" filter="url(#legal-slip)">
+    <rect x="536" y="195" width="379" height="331" rx="5" fill="#fcf6e6" />
+    <rect x="536" y="195" width="379" height="10" rx="1" fill="#b54330" />
+    <text x="573" y="277" font-size="38" fill="#352921" font-weight="550" letter-spacing="-.025em" font-family="Georgia,serif">Staff review</text>
+    <path d="M573 302H877" fill="none" stroke="#9c8c74" stroke-width="1.5" />
+    <rect x="574" y="339" width="27" height="27" rx="3" fill="none" stroke="#735344" stroke-width="2"/><rect x="574" y="399" width="27" height="27" rx="3" fill="none" stroke="#735344" stroke-width="2"/>
+    <text x="623" y="361" font-size="25" fill="#282726" font-weight="500" letter-spacing="-.025em" >Check timing</text><text x="623" y="421" font-size="25" fill="#282726" font-weight="500" letter-spacing="-.025em" >Check conflicts</text>
+    <path d="M573 467h300" fill="none" stroke="#c5b9a7" stroke-width="1" />
+    <text x="573" y="500" font-size="17" fill="#b54330" font-weight="600" letter-spacing="-.025em" font-family="ui-monospace, Consolas, monospace">AWAITING REVIEW</text>
+    <path d="M818 249V150a17 17 0 0 1 34 0v87a10 10 0 0 1-20 0v-62" fill="none" stroke="#534c44" stroke-width="7" />
+    <path d="M817 248V149a17 17 0 0 1 34 0v87a10 10 0 0 1-20 0v-62" fill="none" stroke="#e3dfd9" stroke-width="3" />
+  </g></svg></div>
+    </a></article></div>
+  </article><section class="closing frame"><div>
+    <span class="badge"><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14q2 0 2 2v10q0 2-2 2H5q-2 0-2-2V7q0-2 2-2Zm-2 2 9 6 9-6"/></svg></span>Get in touch</span>
+    <h2>What’s slowing<br><span class="silver">your team down?</span></h2>
+    <p>Tell me about the role and one task your team keeps doing by hand.</p>
+    <a class="btn primary" href="../../../hire/index.html">Work with me <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div></section></main>
+  <footer><div class="frame">
+    <div class="foot-top"><div><a class="brand" href="../../../index.html" aria-label="Ace Canacan, home"><img src="../../../assets/mark.svg" width="34" height="34" alt=""><span>Ace<br>Canacan</span></a><p>AI Automation Engineer<br>Philippines</p></div>
+    <div><h2>Explore</h2><a href="../../../index.html">Home</a><a href="../../../work/case-studies/index.html">All case studies</a><a href="../../../about/index.html">About Ace</a></div>
+    <div><h2>Connect</h2><a href="../../../hire/index.html">Hire me</a><a href="../../../resume/index.html">Résumé</a></div>
+    <div class="foot-email"><h2>Email</h2><a href="mailto:acecanacanjr@gmail.com?subject=Working%20together%20%C2%B7%20AI%20automation">acecanacanjr@gmail.com <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Ace Canacan</span><a href="#top">Back to top ↑</a></div>
+  </div></footer>
+</body>
+</html>

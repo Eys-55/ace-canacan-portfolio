@@ -1,0 +1,362 @@
+<!doctype html>
+<html id="top" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Reading referrals with 96% staff-verified accuracy · Ace Canacan</title>
+  <meta name="description" content="I built a pipeline that reads three fields from web forms and fax text while keeping direct identifiers out of the model input.">
+  <meta property="og:title" content="Reading referrals with 96% staff-verified accuracy · Ace Canacan">
+  <meta property="og:description" content="I built a pipeline that reads three fields from web forms and fax text while keeping direct identifiers out of the model input.">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/mark.svg">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script defer src="../../../assets/site.js"></script>
+  <script defer src="../../../assets/demo.js"></script>
+</head>
+<body class="page-case">
+  <a href="#main" class="skip">Skip to content</a>
+    <header class="topbar"><div class="frame header-row">
+      <a class="brand" href="../../../index.html" aria-label="Ace Canacan, home"><img src="../../../assets/mark.svg" width="34" height="34" alt=""><span>Ace<br>Canacan</span></a>
+      <button hidden type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Open navigation"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      <nav id="nav" aria-label="Main"><a href="../../../index.html">Home</a><a href="../../../work/case-studies/index.html" aria-current="location">Work</a><a href="../../../about/index.html">About</a><a href="../../../resume/index.html">Résumé</a></nav>
+      <a class="btn primary" href="../../../hire/index.html">Hire me <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div></header>
+  <main id="main" tabindex="-1"><article class="frame detail">
+    <header class="case-top">
+      <a class="return" href="../../../work/case-studies/index.html"><span class="badge"><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></span>Case studies</span></a>
+      <h1>Reading referrals with 96% staff-verified accuracy</h1>
+      <div class="byline"><span class="sector">Healthcare</span>
+        <span>US healthcare provider</span>
+        <div class="jumps"><a href="#workflow" class="jump">Explore workflow <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><a href="#demo" class="jump">Try demo <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l13-8Z"/></svg></a></div>
+      </div>
+    </header>
+    <figure class="case-figure" role="img" aria-label="A referral form with masked identifiers and a blue scan line leading to three extracted fields."><svg class="art art-documents" viewBox="0 0 1060 642" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" fill="none"><defs>
+    <linearGradient id="documents-base" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#182535"/><stop offset="0.500" stop-color="#09172b"/><stop offset="1.000" stop-color="#060d19"/></linearGradient>
+    <linearGradient id="documents-sheet" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#fff"/><stop offset="0.500" stop-color="#cad8e9"/><stop offset="1.000" stop-color="#a7bacf"/></linearGradient>
+    <linearGradient id="documents-window" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#253e59"/><stop offset="0.500" stop-color="#102337"/><stop offset="1.000" stop-color="#13263b"/></linearGradient>
+    <linearGradient id="documents-beam" x2="0" y2="1"><stop offset="0.000" stop-color="#72dcff00"/><stop offset="0.500" stop-color="#6bc6ff5e"/><stop offset="1.000" stop-color="#57e8ffb3"/></linearGradient>
+    <filter id="documents-glare" x="-60%" y="-150%" width="220%" height="400%"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="documents-panel" x="-60%" y="-60%" width="220%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="28" stdDeviation="24" flood-color="#020619" flood-opacity="0.48"/></filter>
+    <pattern id="documents-field" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" fill="none" stroke="#a0c3e3" stroke-width="1.5" />
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#documents-base)" opacity="1"/><rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#documents-field)" opacity="0.14"/>
+  <g transform="rotate(-7 377 330)" filter="url(#documents-panel)">
+    <rect x="155" y="70" width="453" height="670" rx="6" fill="url(#documents-sheet)" />
+    <text x="204" y="155" font-size="46" fill="#27354a" font-weight="680" letter-spacing="-.025em" >Referral</text>
+    <path d="M205 187H558" fill="none" stroke="#526982" stroke-width="2" />
+    <rect x="205" y="225" width="177" height="24" rx="2" fill="#0f1929" />
+    <rect x="407" y="225" width="132" height="24" rx="2" fill="#0f1929" />
+    <rect x="205" y="268" width="235" height="20" rx="2" fill="#0f1929" />
+    <rect x="205" y="367" width="295" height="14" rx="2" fill="#3a5670" /><rect x="205" y="424" width="268" height="14" rx="2" fill="#3a5670" /><rect x="205" y="481" width="241" height="14" rx="2" fill="#3a5670" /><rect x="205" y="538" width="214" height="14" rx="2" fill="#3a5670" />
+    <rect x="205" y="595" width="235" height="20" rx="2" fill="#121e2e" />
+    <rect x="205" y="638" width="128" height="20" rx="2" fill="#121e2e" />
+  </g>
+  <rect x="81" y="216" width="567" height="122" rx="0" fill="url(#documents-beam)" />
+  <path d="M83 337H650" fill="none" stroke="#169cff" stroke-width="22" filter="url(#documents-glare)"/>
+  <path d="M83 337H650" fill="none" stroke="#bcffff" stroke-width="4" />
+  <g filter="url(#documents-panel)">
+    <rect x="540" y="150" width="393" height="345" rx="24" fill="url(#documents-window)" stroke="#799ab9" stroke-width="1.5"/>
+    <text x="580" y="211" font-size="30" fill="#fff" font-weight="580" letter-spacing="-.025em" >Extracted fields</text>
+    <path d="M579 238H892" fill="none" stroke="#53718c" stroke-width="1.5" />
+    
+      <circle cx="599" cy="291" r="19" fill="#254866"/>
+      <path d="M591 291l6 6 12-13" fill="none" stroke="#99dafa" stroke-width="3" />
+      <text x="640" y="300" font-size="26" fill="#d7e7f9" font-weight="500" letter-spacing="-.025em" >Payer</text>
+      <path d="M862 291h27" fill="none" stroke="#99dafa" stroke-width="2" />
+    
+      <circle cx="599" cy="362" r="19" fill="#254866"/>
+      <path d="M591 362l6 6 12-13" fill="none" stroke="#99dafa" stroke-width="3" />
+      <text x="640" y="371" font-size="26" fill="#d7e7f9" font-weight="500" letter-spacing="-.025em" >Referral</text>
+      <path d="M862 362h27" fill="none" stroke="#99dafa" stroke-width="2" />
+    
+      <circle cx="599" cy="433" r="19" fill="#254866"/>
+      <path d="M591 433l6 6 12-13" fill="none" stroke="#99dafa" stroke-width="3" />
+      <text x="640" y="442" font-size="26" fill="#d7e7f9" font-weight="500" letter-spacing="-.025em" >Visit reason</text>
+      <path d="M862 433h27" fill="none" stroke="#99dafa" stroke-width="2" />
+    
+  </g>
+  <path d="M54 148v-40h40M54 507v40h40M966 108h40v40m0 359v40h-40" fill="none" stroke="#99dafa" stroke-width="3" /></svg></figure>
+    <section class="metrics" aria-label="Project results">
+      <div><strong>96%</strong><span>Staff-verified extraction accuracy</span></div><div><strong>1,900</strong><span>Forms and faxes per year</span></div><div><strong>3 fields</strong><span>Payer, referral and visit reason</span></div>
+    </section>
+    <div class="story">
+      <div class="read"><p class="standfirst">I built a pipeline that reads three fields from web forms and fax text while keeping direct identifiers out of the model input.</p></div>
+      <dl class="facts"><div><dt>Built by</dt><dd>Ace Canacan</dd></div><div><dt>Role</dt><dd>AI Automation Engineer</dd></div><div><dt>Setting</dt><dd>US healthcare provider</dd></div><div><dt>Engagement</dt><dd>Full-time</dd></div><div><dt>Tools</dt><dd>n8n, AWS, OCR, Claude tool use</dd></div></dl>
+      <section class="read"><h2>One queue, two kinds of document</h2><p>The intake team handled web forms and faxes. One arrived as form fields and the other as text from optical character recognition. Staff needed the same three pieces of information from either source.</p><p>I ran the n8n pipeline in a US region on AWS. Before a Claude API call, it masked names, dates of birth, phone numbers and member IDs. A tool schema specified the three fields to extract. I linked the result back to the original record by ID.</p></section>
+      <section class="architecture" id="workflow" aria-labelledby="workflow-heading">
+    <div class="print-id"><span>Ace Canacan · Document extraction</span><span>acecanacanjr@gmail.com</span></div>
+    <div class="read"><span class="eyeline">Workflow architecture</span>
+      <h2 id="workflow-heading">From a document to three fields</h2>
+      <p>Inspect where identifiers drop out and how an exception comes back to a person. This simplified example uses synthetic data.</p>
+    </div>
+    <div class="machine">
+      <div class="runbar" hidden>
+        <div class="traces">
+          <strong>Run an example</strong>
+          <a href="#adapt" class="jump">Adapt &amp; copy <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <div class="trace-buttons" role="group" aria-label="Run a synthetic example">
+            <button type="button" data-run="0" aria-pressed="false" data-trace="A sample referral arrives as a fax.|The identifying fields are masked before extraction.|All three fields are present and the reference matches.|The fields are attached to the original record for staff review."><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l13-8Z"/></svg><span>Verified result</span></button><button type="button" data-run="1" aria-pressed="false" data-trace="A sample referral arrives as a fax.|The identifiers are masked, but the payer field is unreadable.|An expected field is missing, so the record is held.|Staff can compare the result with the original fax."><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l13-8Z"/></svg><span>Unclear result</span></button>
+          </div>
+        </div>
+        <p class="trace-output" role="status"></p>
+      </div>
+      <div class="map" role="group" aria-label="Workflow steps" hidden><svg class="wires horizontal" aria-hidden="true" viewBox="0 0 1000 260" preserveAspectRatio="none">
+    <path data-link="1" d="M110 130H350"/>
+    <path data-link="2" d="M350 130H590"/>
+    <path data-link="3" d="M590 130H718C770 130 723 60 780 60H894"/>
+    <path data-link="4" d="M590 130H718C770 130 723 200 780 200H894"/>
+  </svg>
+  <svg class="wires vertical" aria-hidden="true" viewBox="0 0 400 400" preserveAspectRatio="none">
+    <path data-link="1" d="M200 40V136"/>
+    <path data-link="2" d="M200 136V232"/>
+    <path data-link="3" d="M200 232V278Q200 300 180 300H116Q96 300 96 320V360"/>
+    <path data-link="4" d="M200 232V278Q200 300 220 300H284Q304 300 304 320V360"/>
+  </svg><button type="button" class="station" data-step="0" aria-pressed="true" aria-controls="stage-0">
+    <span class="station-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h9l5 5v13H5ZM14 3v6h5M9 13h6m-6 4h4"/></svg></span>
+    <span><span class="node-num">01</span>Read document</span>
+  </button><button type="button" class="station" data-step="1" aria-pressed="false" aria-controls="stage-1">
+    <span class="station-icon"><svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M4 10h16v11H4Zm8 4v3"/></svg></span>
+    <span><span class="node-num">02</span>Mask and extract</span>
+  </button><button type="button" class="station" data-step="2" aria-pressed="false" aria-controls="stage-2">
+    <span class="station-icon"><svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 12h5c6 0 3-7 9-7h4m-3-3 3 3-3 3M8 12c6 0 3 7 9 7h4m-3-3 3 3-3 3"/></svg></span>
+    <span><span class="node-num">03</span>Verify fields</span>
+  </button><button type="button" class="station" data-step="3" aria-pressed="false" aria-controls="stage-3">
+    <span class="station-icon"><svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 6v12c0 4 16 4 16 0V6M4 6c0-4 16-4 16 0S4 10 4 6m0 6c0 4 16 4 16 0"/></svg></span>
+    <span><span class="node-num">04A</span>Link result</span>
+  </button><button type="button" class="station" data-step="4" aria-pressed="false" aria-controls="stage-4">
+    <span class="station-icon"><svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 21a8 7 0 0 1 16 0M16 7a4 4 0 1 0-8 0 4 4 0 1 0 8 0"/></svg></span>
+    <span><span class="node-num">04B</span>Staff review</span>
+  </button></div>
+      <p class="print-choice">Can the result be linked? Choose 04A for “Verified result” or 04B for “Unclear result”.</p>
+      <div class="sheets" aria-live="polite" aria-atomic="true"><section class="sheet" id="stage-0">
+    <div class="sheet-title"><h3>01 · Read document</h3><span>Intake system</span></div>
+    <p>Read the form fields or convert the fax to text. Assign a reference and retain the source document in the staff system.</p>
+    <dl><div><dt>Input</dt><dd>Form or fax</dd></div><div><dt>Output</dt><dd>Source text and reference</dd></div></dl>
+  </section><section class="sheet" id="stage-1">
+    <div class="sheet-title"><h3>02 · Mask and extract</h3><span>Processing step</span></div>
+    <p>Replace direct identifiers before extraction. Hold the record if masking cannot be verified. Ask only for the payer, referral and reason for visit.</p>
+    <dl><div><dt>Input</dt><dd>Source text</dd></div><div><dt>Output</dt><dd>Three proposed fields or a hold</dd></div></dl>
+  </section><section class="sheet" id="stage-2">
+    <div class="sheet-title"><h3>03 · Verify fields</h3><span>Validation step</span></div>
+    <p>Check that the expected fields are present and the reference still maps to one original document. Route a failed or ambiguous result to staff.</p>
+    <dl><div><dt>Input</dt><dd>Proposed fields and local reference</dd></div><div><dt>Output</dt><dd>Verified match or hold</dd></div></dl>
+  </section><section class="sheet" id="stage-3">
+    <div class="sheet-title"><h3>04A · Link result</h3><span>Intake system</span></div>
+    <p>Use the local reference to attach the fields to the original record. Track the request outcome for later review without adding source text to a notification.</p>
+    <dl><div><dt>Input</dt><dd>Matched result</dd></div><div><dt>Output</dt><dd>Linked fields for staff</dd></div></dl>
+  </section><section class="sheet" id="stage-4">
+    <div class="sheet-title"><h3>04B · Staff review</h3><span>Intake staff</span></div>
+    <p>Keep the uncertain item separate from accepted results. Staff compare it against the original, correct it or request a clearer document.</p>
+    <dl><div><dt>Input</dt><dd>Unreadable or uncertain fields</dd></div><div><dt>Output</dt><dd>Reviewed record or new request</dd></div></dl>
+  </section></div>
+      <div class="flow-controls" hidden>
+        <button type="button" class="previous" aria-label="Previous step"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+        <span class="position"></span>
+        <button type="button" class="btn secondary next"><span>Next step</span> <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <div class="branch" hidden><p>Can the result be linked?</p>
+         <button type="button" class="btn secondary" data-route="3">Verified result <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><button type="button" class="btn secondary" data-route="4">Unclear result <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <section class="adapt" id="adapt" aria-labelledby="adapt-heading">
+    <div class="setup">
+      <span class="eyeline">Adapt this workflow</span>
+      <h3 id="adapt-heading">Where do your documents come from?</h3>
+      <div class="choices" role="group" aria-labelledby="adapt-heading" hidden>
+        <button type="button" data-choice="0" aria-pressed="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Web forms</button><button type="button" data-choice="1" aria-pressed="false"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Scanned faxes</button>
+      </div>
+      <div class="alternatives" aria-live="polite" aria-atomic="true">
+        <div class="variant">
+          <strong>Web forms</strong><p>Map the source fields to the three values required for extraction. Keep identifiers in the intake system and check any free text for identifiers before processing.</p>
+          <p class="verify"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg> <span>Place a synthetic name inside a free-text field. Confirm it never reaches the extraction step.</span></p>
+        </div><div class="variant">
+          <strong>Scanned faxes</strong><p>Check page count and readability before masking the recognized text. Send an incomplete scan to staff with a reference to the original document.</p>
+          <p class="verify"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg> <span>Omit one page from a numbered sample. The workflow should hold the scan for review.</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="proving"><strong>Test with synthetic data</strong><p>Use a synthetic form with direct identifiers and another with an unreadable field. Inspect the masked input and verify that the uncertain field does not silently become an accepted result.</p></div>
+    <div class="machine-header" hidden>
+      <span>Both paths and your setup are included.</span>
+      <div class="exports"><button hidden type="button" class="btn secondary" data-print><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h.1"/></svg> Print guide</button>
+        <button hidden type="button" class="btn primary" data-copy="blueprint"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2Zm5-4q0-1-2-1H5q-2 0-2 2v8q0 2 1 2"/></svg> Copy workflow</button></div>
+    </div>
+    <div id="copy-notice" class="copy-result" role="status" aria-live="polite"></div>
+    <textarea id="blueprint" rows="9" aria-label="Plain-language workflow" hidden readonly>Document extraction · A workflow to adapt
+
+Inspect where identifiers drop out and how an exception comes back to a person.
+
+01 · Read document — Intake system
+Input — Form or fax
+Read the form fields or convert the fax to text. Assign a reference and retain the source document in the staff system.
+Result — Source text and reference
+
+02 · Mask and extract — Processing step
+Input — Source text
+Replace direct identifiers before extraction. Hold the record if masking cannot be verified. Ask only for the payer, referral and reason for visit.
+Result — Three proposed fields or a hold
+
+03 · Verify fields — Validation step
+Input — Proposed fields and local reference
+Check that the expected fields are present and the reference still maps to one original document. Route a failed or ambiguous result to staff.
+Result — Verified match or hold
+
+Can the result be linked?
+04A · Verified result
+04B · Unclear result
+
+04A · Link result — Intake system
+Input — Matched result
+Use the local reference to attach the fields to the original record. Track the request outcome for later review without adding source text to a notification.
+Result — Linked fields for staff
+
+04B · Staff review — Intake staff
+Input — Unreadable or uncertain fields
+Keep the uncertain item separate from accepted results. Staff compare it against the original, correct it or request a clearer document.
+Result — Reviewed record or new request
+
+Test with synthetic data
+
+Use a synthetic form with direct identifiers and another with an unreadable field. Inspect the masked input and verify that the uncertain field does not silently become an accepted result.</textarea>
+  </section>
+    </div>
+  </section>
+      <section id="demo" class="inspection" aria-labelledby="demo-title">
+    <div class="read">
+      <h2 id="demo-title">Inspect the model input</h2>
+      <p class="instructions" hidden>Step through a sample form. See exactly which fields leave the intake system.</p>
+    </div>
+    <div class="lab" data-demo="documents">
+      <div class="lab-meta"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q12-3 22 12 12 27 2 12ZM15 12a3 3 0 1 0-6 0 3 3 0 0 0 6 0"/></svg> Illustrative demo <span>·</span> Synthetic data</div>
+      <div class="lab-live" hidden>
+        <div class="switcher" role="group" aria-label="Inspect the model input"><button type="button" data-state="0" aria-pressed="true">Original form</button><button type="button" data-state="1" aria-pressed="false">Masked input</button><button type="button" data-state="2" aria-pressed="false">Result</button></div>
+        <div class="stage" aria-live="polite" aria-atomic="true"></div>
+      </div>
+      <p class="demo-fallback">Names, member IDs, dates of birth and phone numbers are masked. Payer, referral and visit reason remain for extraction.</p>
+    </div>
+  </section>
+      <section class="read"><h2>Keep a trail when a step fails</h2><p>I added retries and separate error workflows, and logged requests for audit review. The team could trace a request by its record ID without putting the original identifiers back into the model input.</p></section>
+      <section class="read outcome"><h2>What changed</h2><p>Staff verified 96% accuracy for the extracted intake data at a volume of 1,900 forms and faxes a year. This measures the extraction task. Staff still handled review and follow-up.</p>
+        
+        <a class="contact-line" href="mailto:acecanacanjr@gmail.com?subject=Working%20together%20%C2%B7%20AI%20automation">Ask me about this project <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </section>
+    </div>
+    <div class="section-head"><h2>More work</h2><a class="btn secondary" href="../../../work/case-studies/index.html">All case studies <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="cards"><article class="project" data-sector="healthcare">
+    <a href="../../../work/case-studies/healthcare-routing/index.html" aria-labelledby="title-healthcare-routing" class="project-link">
+      <div class="card-top"><div><p>US healthcare provider</p><h3 id="title-healthcare-routing">Cutting first response time from 13 to 6 minutes</h3></div>
+      <span class="card-arrow"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
+      <div class="cover" aria-hidden="true"><svg class="art art-routing" viewBox="0 0 1060 642" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" fill="none"><defs>
+    <linearGradient id="routing-bg" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#eeeef4"/><stop offset="0.500" stop-color="#dfdfea"/><stop offset="1.000" stop-color="#c8cbdc"/></linearGradient>
+    <linearGradient id="routing-face" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#fff"/><stop offset="1.000" stop-color="#fafafe"/></linearGradient>
+    <linearGradient id="routing-active" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#5d3bc7"/><stop offset="1.000" stop-color="#9363fc"/></linearGradient>
+    <filter id="routing-paper" x="-60%" y="-60%" width="220%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="18" stdDeviation="28" flood-color="#2d2068" flood-opacity="0.17"/></filter>
+    <filter id="routing-float" x="-60%" y="-60%" width="220%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#50488d" flood-opacity="0.21"/></filter>
+    <filter id="routing-thin" x="-60%" y="-60%" width="220%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1c106a" flood-opacity="0.08"/></filter>
+    <pattern id="routing-dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#5b5671"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#routing-bg)" opacity="1"/><rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#routing-dots)" opacity="0.18"/>
+  <g filter="url(#routing-paper)">
+    <rect x="94" y="88" width="870" height="730" rx="23" fill="url(#routing-face)" stroke="#ffffff" stroke-width="3"/>
+    <path d="M94 192h870" stroke="#e8e7f1" stroke-width="2"/>
+    <rect x="141" y="119" width="46" height="46" rx="13" fill="url(#routing-active)" />
+    <path d="M153 142h22m-11-11v22" fill="none" stroke="#fff" stroke-width="7" />
+    <text x="205" y="152" font-size="32" fill="#1f2038" font-weight="650" letter-spacing="-.025em" >Intake queue</text>
+    <circle cx="896" cy="142" r="22" fill="#eeeafc"/>
+    <path d="M887 142h18m-9-9v18" fill="none" stroke="#6845d3" stroke-width="3" />
+    <text x="145" y="258" font-size="22" fill="#696b83" font-weight="500" letter-spacing="-.025em" >Record</text>
+    <text x="898" y="258" font-size="21" fill="#656781" font-weight="500" letter-spacing="-.025em" text-anchor="end" font-family="ui-monospace, Consolas, monospace">DEMO-042</text>
+    <g><rect x="136" y="295" width="770" height="85" rx="16" fill="white" stroke="#e7e8f0" stroke-width="2"/>
+        <rect x="162" y="315" width="45" height="45" rx="12" fill="#f3f3f8" />
+        <g transform="translate(169 321)">
+        <path d="M4 7h24v20H4ZM4 13h24M10 3v7m12-7v7" fill="none" stroke="#8586a0" stroke-width="2.4" /></g>
+        <text x="230" y="346" font-size="26" fill="#34344c" font-weight="560" letter-spacing="-.025em" >Schedule</text>
+        <path d="M844 338h24m-10-10 10 10-10 10" fill="none" stroke="#9698b0" stroke-width="3" /></g><g><rect x="136" y="401" width="770" height="85" rx="16" fill="#f3f0ff" stroke="#b09ceb" stroke-width="2"/>
+        <rect x="162" y="421" width="45" height="45" rx="12" fill="#e5defe" />
+        <g transform="translate(169 427)">
+        <path d="M16 2 28 7v9q-1 9-12 14Q5 25 4 16V7ZM10 15l4 4 8-8" fill="none" stroke="#6a43d8" stroke-width="2.4" /></g>
+        <text x="230" y="452" font-size="26" fill="#5d34cf" font-weight="560" letter-spacing="-.025em" >Eligibility</text>
+        <path d="M844 444h24m-10-10 10 10-10 10" fill="none" stroke="#9698b0" stroke-width="3" /></g><g><rect x="136" y="507" width="770" height="85" rx="16" fill="white" stroke="#e7e8f0" stroke-width="2"/>
+        <rect x="162" y="527" width="45" height="45" rx="12" fill="#f3f3f8" />
+        <g transform="translate(169 533)">
+        <path d="M8 3h16v26H8ZM13 11h6m-6 6h6m-6 6h3" fill="none" stroke="#8586a0" stroke-width="2.4" /></g>
+        <text x="230" y="558" font-size="26" fill="#34344c" font-weight="560" letter-spacing="-.025em" >Intake status</text>
+        <path d="M844 550h24m-10-10 10 10-10 10" fill="none" stroke="#9698b0" stroke-width="3" /></g>
+  </g>
+  <g filter="url(#routing-float)">
+    <rect x="514" y="342" width="471" height="194" rx="23" fill="#ffffff" stroke="#fdfdff" stroke-width="2"/>
+    <rect x="514" y="377" width="6" height="123" rx="3" fill="url(#routing-active)" />
+    <text x="555" y="396" font-size="24" fill="#585a76" font-weight="520" letter-spacing="-.025em" >Eligibility check</text>
+    <circle cx="927" cy="388" r="5" fill="#bbbace"/><circle cx="911" cy="388" r="5" fill="#bbbace"/><circle cx="895" cy="388" r="5" fill="#bbbace"/>
+    <rect x="551" y="426" width="200" height="68" rx="34" fill="#f0ecff" />
+    <circle cx="589" cy="460" r="15" fill="#784bed"/>
+    <path d="M589 451v9l6 4" fill="none" stroke="#fff" stroke-width="2.7" />
+    <text x="616" y="470" font-size="28" fill="#5832c0" font-weight="600" letter-spacing="-.025em" >Pending</text>
+    <text x="945" y="469" font-size="23" fill="#6a6d88" font-weight="500" letter-spacing="-.025em" text-anchor="end" font-family="ui-monospace, Consolas, monospace">DEMO-042</text>
+  </g></svg></div>
+    </a></article><article class="project" data-sector="tools">
+    <a href="../../../work/case-studies/workflow-guard/index.html" aria-labelledby="title-workflow-guard" class="project-link">
+      <div class="card-top"><div><p>Independent project</p><h3 id="title-workflow-guard">Catching 37 risky workflow changes before deployment</h3></div>
+      <span class="card-arrow"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
+      <div class="cover" aria-hidden="true"><svg class="art art-guard" viewBox="0 0 1060 642" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" fill="none"><defs>
+    <linearGradient id="guard-bg" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#101d42"/><stop offset="0.500" stop-color="#070e24"/><stop offset="1.000" stop-color="#030614"/></linearGradient>
+    <radialGradient id="guard-pool" cx=".5" cy=".42" r=".56"><stop offset="0.000" stop-color="#324d9b"/><stop offset="0.500" stop-color="#141e47"/><stop offset="1.000" stop-color="#0c102600"/></radialGradient>
+    <linearGradient id="guard-tile" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#485d9c"/><stop offset="0.500" stop-color="#1e305e"/><stop offset="1.000" stop-color="#101b3a"/></linearGradient>
+    <linearGradient id="guard-interior" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0.000" stop-color="#303f76"/><stop offset="0.500" stop-color="#142452"/><stop offset="1.000" stop-color="#16224a"/></linearGradient>
+    <linearGradient id="guard-spark" x2="0" y2="1"><stop offset="0.000" stop-color="#5d65ae00"/><stop offset="0.500" stop-color="#9aafff"/><stop offset="1.000" stop-color="#748ada00"/></linearGradient>
+    <filter id="guard-shine" x="-60%" y="-150%" width="220%" height="400%"><feGaussianBlur stdDeviation="10"/></filter>
+    <pattern id="guard-dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.7" fill="#aecbff"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#guard-bg)" opacity="1"/><rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#guard-pool)" opacity="0.84"/><rect x="0" y="0" width="1060" height="642" rx="0" fill="url(#guard-dots)" opacity="0.24"/>
+  <g opacity=".22"><path d="M-10 281h140M925 281H1070" fill="none" stroke="#96a3ff" stroke-width="1" /><path d="M-10 301h140M925 301H1070" fill="none" stroke="#96a3ff" stroke-width="1" /><path d="M-10 321h140M925 321H1070" fill="none" stroke="#96a3ff" stroke-width="1" /><path d="M-10 341h140M925 341H1070" fill="none" stroke="#96a3ff" stroke-width="1" /></g>
+  <g filter="url(#guard-shine)"><path d="M226 316H295C378 316 314 163 407 163H478M594 163H667Q717 163 717 215V263Q717 316 768 316H821" fill="none" stroke="#82a1ff" stroke-width="10" /><path d="M295 316C378 316 314 464 407 464H461" fill="none" stroke="#f3923d" stroke-width="9" /></g>
+  <path d="M226 316H295C378 316 314 163 407 163H478M594 163H667Q717 163 717 215V263Q717 316 768 316H821" fill="none" stroke="#becfff" stroke-width="4" />
+  <path d="M295 316C378 316 314 464 407 464H461" fill="none" stroke="#ffbb62" stroke-width="4" />
+  <circle cx="296" cy="316" r="12" fill="#506ac1"/><circle cx="296" cy="316" r="6" fill="#e8f2ff"/>
+  <circle cx="388" cy="166" r="5" fill="#e3edff"/><circle cx="717" cy="241" r="5" fill="#e3edff"/>
+  <g transform="translate(163 316)">
+      <rect x="-62" y="-62" width="124" height="124" rx="33" fill="#738dfa22" stroke="#98abff32" stroke-width="2"/>
+      <rect x="-53" y="-53" width="106" height="106" rx="26" fill="url(#guard-tile)" stroke="#91aaff66" stroke-width="2"/>
+      <rect x="-47" y="-47" width="94" height="94" rx="21" fill="url(#guard-interior)" stroke="#9ab9fb1c" stroke-width="2"/>
+      <path d="M-23 1h44M7-13 21 1 7 15M-12-18v-5h-16v48h16v-5" fill="none" stroke="#e3edff" stroke-width="4" />
+      <text x="0" y="103" font-size="25" fill="#d2dbf9" font-weight="520" letter-spacing="-.025em" text-anchor="middle">Import</text>
+    </g>
+  <g transform="translate(533 163)">
+      <rect x="-62" y="-62" width="124" height="124" rx="33" fill="#738dfa22" stroke="#98abff32" stroke-width="2"/>
+      <rect x="-53" y="-53" width="106" height="106" rx="26" fill="url(#guard-tile)" stroke="#91aaff66" stroke-width="2"/>
+      <rect x="-47" y="-47" width="94" height="94" rx="21" fill="url(#guard-interior)" stroke="#9ab9fb1c" stroke-width="2"/>
+      <path d="M-17 2l12 12 23-28M0-29l25 9v16q0 22-25 34-25-12-25-34v-16Z" fill="none" stroke="#e3edff" stroke-width="4" />
+      <text x="0" y="103" font-size="25" fill="#d2dbf9" font-weight="520" letter-spacing="-.025em" text-anchor="middle">Validate</text>
+    </g>
+  <g transform="translate(884 316)">
+      <rect x="-62" y="-62" width="124" height="124" rx="33" fill="#738dfa22" stroke="#98abff32" stroke-width="2"/>
+      <rect x="-53" y="-53" width="106" height="106" rx="26" fill="url(#guard-tile)" stroke="#91aaff66" stroke-width="2"/>
+      <rect x="-47" y="-47" width="94" height="94" rx="21" fill="url(#guard-interior)" stroke="#9ab9fb1c" stroke-width="2"/>
+      <path d="M0 9v-33m-15 15 15-15L15-9M-24 9v15h48V9" fill="none" stroke="#e3edff" stroke-width="4" />
+      <text x="0" y="103" font-size="25" fill="#d2dbf9" font-weight="520" letter-spacing="-.025em" text-anchor="middle">Deploy</text>
+    </g>
+  <path d="M769 76V561" fill="none" stroke="url(#guard-spark)" stroke-width="3" />
+  <path d="M602 464H676Q717 464 717 423V380Q717 316 769 316" fill="none" stroke="#7685b7" stroke-width="3" stroke-dasharray="8 12"/>
+  <circle cx="460" cy="464" r="7" fill="#ffbb62"/><circle cx="602" cy="464" r="7" fill="#9da9d0"/>
+  <rect x="482" y="413" width="102" height="102" rx="26" fill="#ffbb6218" stroke="#ffb261" stroke-width="2"/>
+  <path d="M533 438l25 46h-50ZM533 454v11m0 9v.5" fill="none" stroke="#ffbb62" stroke-width="4" />
+  <text x="533" y="566" font-size="25" fill="#ffbb62" font-weight="530" letter-spacing="-.025em" text-anchor="middle">Missing error path</text></svg></div>
+    </a></article></div>
+  </article><section class="closing frame"><div>
+    <span class="badge"><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14q2 0 2 2v10q0 2-2 2H5q-2 0-2-2V7q0-2 2-2Zm-2 2 9 6 9-6"/></svg></span>Get in touch</span>
+    <h2>What’s slowing<br><span class="silver">your team down?</span></h2>
+    <p>Tell me about the role and one task your team keeps doing by hand.</p>
+    <a class="btn primary" href="../../../hire/index.html">Work with me <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div></section></main>
+  <footer><div class="frame">
+    <div class="foot-top"><div><a class="brand" href="../../../index.html" aria-label="Ace Canacan, home"><img src="../../../assets/mark.svg" width="34" height="34" alt=""><span>Ace<br>Canacan</span></a><p>AI Automation Engineer<br>Philippines</p></div>
+    <div><h2>Explore</h2><a href="../../../index.html">Home</a><a href="../../../work/case-studies/index.html">All case studies</a><a href="../../../about/index.html">About Ace</a></div>
+    <div><h2>Connect</h2><a href="../../../hire/index.html">Hire me</a><a href="../../../resume/index.html">Résumé</a></div>
+    <div class="foot-email"><h2>Email</h2><a href="mailto:acecanacanjr@gmail.com?subject=Working%20together%20%C2%B7%20AI%20automation">acecanacanjr@gmail.com <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Ace Canacan</span><a href="#top">Back to top ↑</a></div>
+  </div></footer>
+</body>
+</html>
