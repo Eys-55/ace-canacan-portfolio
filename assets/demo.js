@@ -18,8 +18,8 @@
     const staff = { 'Record ID':'DEMO-042', 'Name':'DEMO NAME', 'Request':'Eligibility check', 'Status':'PENDING' }
     const agent = { 'Record ID':staff['Record ID'], 'Status':staff.Status }
     const views = [
-      panel('Intake desk',fields(staff),marker('purple','4 fields')),
-      panel('Tool response',fields(agent),marker('purple','2 fields')),
+      panel('Intake desk',fields(staff),marker('accent','4 fields')),
+      panel('Tool response',fields(agent),marker('accent','2 fields')),
       panel('Google Chat',message('Intake queue','An inquiry is ready for review. Open the intake queue to respond.'),marker('good','Staff only'))
     ]
     const reasons = [
@@ -69,7 +69,7 @@
       'The four identifier values have been removed. The model receives the remaining fields.',
       'The structured response contains just three fields. The workflow links it to the original inquiry outside the model.'
     ]
-    return panel(labels[index],fields(data),marker('purple', index===2 ? '3 fields' : index===1 ? '4 masked' : '7 fields')) + note(descriptions[index])
+    return panel(labels[index],fields(data),marker('accent', index===2 ? '3 fields' : index===1 ? '4 masked' : '7 fields')) + note(descriptions[index])
   }
 
   function evals(index) {
@@ -123,9 +123,9 @@
     let workflow, rule, state
     function render() {
       const labels = {
-        ready:['Run check','Ready',rule.ready,'purple'],
+        ready:['Run check','Ready',rule.ready,'accent'],
         failed:[rule.action,'Blocked',rule.failed,'amber'],
-        repaired:['Run again','Edited',rule.repaired,'purple'],
+        repaired:['Run again','Edited',rule.repaired,'accent'],
         passed:['Reset demo','Passed','All three checks passed. This simulation ends here. Nothing was deployed.','good']
       }
       const [cta,status,reason,tone] = labels[state]
